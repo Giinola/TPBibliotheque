@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.tp8biblio.controller.EmpruntController">
+
+    <!-- Saisie emprunt -->
+    <TextField fx:id="idEleveField" promptText="ID Élève" />
+    <TextField fx:id="codeIsbnField" promptText="Code ISBN" />
+    <TextField fx:id="dateEmpruntField" promptText="Date Emprunt (YYYY-MM-DD)" />
+    <TextField fx:id="dateRetourField" promptText="Date Retour (YYYY-MM-DD)" />
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Ajouter" onAction="#ajouterEmprunt" />
+        <Button text="Supprimer" onAction="#supprimerEmprunt" />
+    </HBox>
+
+    <!-- Tableau des emprunts -->
+    <TableView fx:id="tableEmprunts" prefHeight="200" prefWidth="600">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" />
+            <TableColumn fx:id="colIdEleve" text="ID Élève" />
+            <TableColumn fx:id="colIsbn" text="Code ISBN" />
+            <TableColumn fx:id="colDateEmprunt" text="Date Emprunt" />
+            <TableColumn fx:id="colDateRetour" text="Date Retour" />
+        </columns>
+    </TableView>
+</VBox>

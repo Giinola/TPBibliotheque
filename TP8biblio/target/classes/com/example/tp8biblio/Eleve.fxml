@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.tp8biblio.controller.EleveController">
+
+    <TextField fx:id="nomField" promptText="Nom" />
+    <TextField fx:id="prenomField" promptText="Prénom" />
+    <TextField fx:id="classeField" promptText="Classe" />
+
+    <Button text="Ajouter" onAction="#ajouterEleve" />
+    <Button text="Supprimer" onAction="#supprimerEleve" />
+
+    <TableView fx:id="tableEleves">
+
+        <columns>
+            <TableColumn text="ID" fx:id="colId">
+                <cellValueFactory>
+                    <PropertyValueFactory property="idEleve" />
+                </cellValueFactory>
+            </TableColumn>
+            <TableColumn text="Nom" fx:id="colNom">
+                <cellValueFactory>
+                    <PropertyValueFactory property="nom" />
+                </cellValueFactory>
+            </TableColumn>
+            <TableColumn text="Prénom" fx:id="colPrenom">
+                <cellValueFactory>
+                    <PropertyValueFactory property="prenom" />
+                </cellValueFactory>
+            </TableColumn>
+            <TableColumn text="Classe" fx:id="colClasse">
+                <cellValueFactory>
+                    <PropertyValueFactory property="classe" />
+                </cellValueFactory>
+            </TableColumn>
+        </columns>
+
+    </TableView>
+
+</VBox>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.tp8biblio.controller.LivreController">
+
+    <!-- Champs de saisie -->
+    <TextField fx:id="codeIsbnField" promptText="Code ISBN" />
+    <TextField fx:id="titreField" promptText="Titre" />
+    <TextField fx:id="auteurField" promptText="Auteur" />
+    <TextField fx:id="anneeField" promptText="Année de publication" />
+
+    <!-- Boutons -->
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Ajouter" onAction="#ajouterLivre" />
+        <Button text="Supprimer" onAction="#supprimerLivre" />
+    </HBox>
+
+    <!-- Table des livres -->
+    <TableView fx:id="tableLivre" prefWidth="600">
+        <columns>
+
+
+            <TableColumn fx:id="colIsbn" text="Code ISBN">
+                <cellValueFactory>
+                    <PropertyValueFactory property="codeISBN" />
+                </cellValueFactory>
+            </TableColumn>
+
+            <!-- Titre -->
+            <TableColumn fx:id="colTitre" text="Titre">
+                <cellValueFactory>
+                    <PropertyValueFactory property="titre" />
+                </cellValueFactory>
+            </TableColumn>
+
+
+            <TableColumn fx:id="colAuteur" text="Auteur">
+                <cellValueFactory>
+                    <PropertyValueFactory property="auteur" />
+                </cellValueFactory>
+            </TableColumn>
+
+
+            <TableColumn fx:id="colAnnee" text="Année">
+                <cellValueFactory>
+                    <PropertyValueFactory property="anneePublication" />
+                </cellValueFactory>
+            </TableColumn>
+
+        </columns>
+    </TableView>
+
+</VBox>
